@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jugaaro — Electric Scooter</title>
+<meta name="description" content="VoltRun electric scooter — fast, eco-friendly, stylish. Specifications, gallery, pricing and contact." />
+<link rel="manifest" href="manifest.json" />
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a class="logo" href="#">Jugaaro</a>
+<nav class="nav" id="nav">
+<a href="#features">Features</a>
+<a href="#specs">Specs</a>
+<a href="#gallery">Gallery</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+<button id="menuBtn" class="menu-btn" aria-label="menu">☰</button>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="container hero-inner">
+<div class="hero-text">
+<h1>Jugaaro — Aage badho, bina dhuaan ke</h1>
+<p>Electric scooter with 120 km range, fast charge, smart display & tubeless tyres. Smooth ride, zero emission.</p>
+<div class="hero-ctas">
+<a class="btn primary" id="buyNow">Buy Now</a>
+<a class="btn ghost" href="#specs">See Specs</a>
+</div>
+<ul class="quick-list">
+<li>Range: 120 km</li>
+<li>Top speed: 80 km/h</li>
+<li>Fast charge: 0–80% in 45 min</li>
+</ul>
+</div>
+<div class="hero-image">
+<img src="https://images.timesdrive.in/photo/msid-151053050,thumbsize-280622/151053050.jpg" alt="Electric scooter" />
+</div>
+</div>
+</section>
+
+<section id="features" class="section container">
+<h2>Features</h2>
+<div class="features-grid">
+<article class="feature">
+<h3>Smart Dashboard</h3>
+<p>Connected app, ride stats and navigation on the LED display.</p>
+</article>
+<article class="feature">
+<h3>Dual Suspension</h3>
+<p>Comfortable on city roads and rough patches.</p>
+</article>
+<article class="feature">
+<h3>Regenerative Braking</h3>
+<p>Recover energy while you ride for extended range.</p>
+</article>
+<article class="feature">
+<h3>Safety</h3>
+<p>ABS, tubeless tyres and bright LED headlight for night safety.</p>
+</article>
+</div>
+</section>
+
+<section id="specs" class="section container specs">
+<h2>Specifications</h2>
+<table class="spec-table">
+<tr><th>Parameter</th><th>Value</th></tr>
+<tr><td>Range</td><td>120 km</td></tr>
+<tr><td>Top speed</td><td>80 km/h</td></tr>
+<tr><td>Battery</td><td>4.5 kWh Li-ion</td></tr>
+<tr><td>Charging</td><td>AC charger, 0–80% in 45 min</td></tr>
+<tr><td>Weight</td><td>95 kg</td></tr>
+</table>
+</section>
+<section id="gallery" class="section container">
+<h2>Gallery</h2>
+<div class="gallery-grid">
+<img src="https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-O9/Color_Images/Titanium-Grey-Glossy/left.webp" alt="scooter 1">
+
+<img src="https://www.chetak.com/-/media/Assets/bajajauto/blogs/chetak/blogs-chetak3" alt="scooter 2">
+<img src="https://www.rideriver.com/_next/image?url=https%3A%2F%2Fprod-river-strapi-1.s3.ap-south-1.amazonaws.com%2FRiver_20250913_Home_Hero_Image_Mobile_8e417100ce.webp&w=3840&q=75" alt="scooter 3">
+
+</div>
+</section>
+
+<section id="pricing" class="section container pricing">
+<h2>Pricing</h2>
+<div class="pricing-grid">
+<article class="card">
+<h3>Standard</h3>
+<p class="price">₹79,999</p>
+<ul>
+<li>Range 80 km</li>
+<li>AC charger</li>
+</ul>
+<button class="btn primary add-cart" data-plan="Standard">Select</button>
+</article>
+<article class="card recommended">
+<h3>Pro</h3>
+<p class="price">₹1,09,999</p>
+<ul>
+<li>Range 120 km</li>
+<li>Fast charger</li>
+</ul>
+<button class="btn primary add-cart" data-plan="Pro">Select</button>
+</article>
+<article class="card">
+<h3>Max</h3>
+<p class="price">₹1,39,999</p>
+<ul>
+<li>Range 180 km</li>
+<li>Dual motor</li>
+</ul>
+<button class="btn primary add-cart" data-plan="Max">Select</button>
+</article>
+</div>
+</section>
+
+<section id="contact" class="section container contact">
+<h2>Contact / Test Ride</h2>
+<form id="contactForm" class="contact-form">
+<label>Full name<input type="text" name="name" required></label>
+<label>Phone<input type="tel" name="phone" required pattern="[0-9]{10}"></label>
+<label>City<input type="text" name="city"></label>
+<button class="btn primary" type="submit">Request Test Ride</button>
+</form>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p>© <span id="year"></span> VoltRun — All rights reserved.</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service.worker.js");
+  }
+</script>
+</body>
+</html>
